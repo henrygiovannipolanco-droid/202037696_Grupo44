@@ -28,9 +28,9 @@ python -m modulos.tarea2.control_presion_gas
 ```
 
 ## GitHub
-El repositorio sugerido por la guía: `202037696_GrupoXX`.
-Antes de publicarlo, confirmar el número de grupo colaborativo. Cada estudiante debe
-realizar commits propios y reales de sus aportes; no se deben simular contribuciones.
+Repositorio colaborativo del Grupo 44 para el desarrollo e integración de los módulos
+correspondientes a la Tarea 5 de Lenguajes Interpretados. El proyecto integra los
+desarrollos de las tareas anteriores mediante control de versiones y trabajo colaborativo.
 
 ## Nota técnica
 Los umbrales del SDM630 son los valores propuestos en la actividad, no ajustes
