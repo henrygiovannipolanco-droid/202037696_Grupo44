@@ -1,41 +1,27 @@
-# Artículo de Sustentación Técnica (borrador)
+Resumen
 
-## Resumen
-Este proyecto consolida tres desarrollos individuales de Python realizados en el
-curso Lenguajes Interpretados: una simulación de control de presión de gas, un
-diccionario de registros para el analizador Eastron SDM630 y una búsqueda
-optimizada para detección de sobrecorriente. La integración se organiza por módulos,
-se documenta y se somete a pruebas unitarias. Los resultados de rendimiento de la
-Tarea 4 se reportarán como mediciones previas del trabajo individual y deberán
-reproducirse en un entorno comparable antes de presentarlos como validación del
-sistema integrado.
+Este proyecto integra tres desarrollos realizados en el curso Lenguajes Interpretados: control de presión de gas, consulta de registros del analizador eléctrico Eastron SDM630 y optimización de búsqueda para alertas de sobrecorriente. La integración se organizó mediante módulos independientes, documentación y pruebas unitarias. Se verificó el funcionamiento de los módulos mediante siete pruebas automatizadas y se realizó una revisión de estilo con Pycodestyle. El propósito es facilitar el mantenimiento, la reutilización y la verificación del código en escenarios de aplicación industrial.
 
-## Introducción
-El reto consiste en organizar soluciones de programación aplicadas a escenarios
-industriales de medición, control y diagnóstico. Se mantienen separados los
-escenarios funcionales de cada tarea, con estructura de proyecto compartida y
-estilo coherente.
+Introducción
 
-## Metodología (ABR)
-Pendiente documentar el reto colaborativo, asignación real de roles, uso de GitHub,
-commits auténticos, pruebas ejecutadas y ambiente de medición. No inventar nombres,
-participaciones ni resultados experimentales.
+El desarrollo de soluciones de programación aplicadas a procesos industriales requiere organización, claridad y confiabilidad. Las actividades integradas representan escenarios de medición, control y diagnóstico. Para consolidar las soluciones, se organizó el código en una estructura modular de Python, separando la lógica de cada tarea y reuniendo las pruebas en un directorio común. Esto facilita la lectura, el mantenimiento y la revisión de los componentes.
 
-## Resultados y discusión
-La Tarea 4 reportó en el trabajo individual 1,29 ms para la búsqueda original y
-241 ns para la versión optimizada con `set`, con mejora estimada de 99,9813%.
-Estos valores son resultados reportados en la entrega previa y deben contrastarse
-mediante nuevas mediciones reproducibles. La estructura modular facilita
-mantenimiento, pruebas y revisión del código.
+Metodología (ABR)
 
-## Conclusiones
-Pendiente de completar después de ejecutar pruebas, revisar integración en GitHub
-y validar mediciones.
+El trabajo se desarrolló mediante la integración y revisión de las soluciones individuales. Se organizaron los módulos de control de presión de gas, consulta de registros SDM630 y detección de sobrecorriente. Se utilizó GitHub para alojar el proyecto y registrar los cambios mediante commits. Se ejecutaron pruebas unitarias con unittest para verificar los comportamientos principales y se revisó la conformidad del código mediante Pycodestyle. La integración se verificó en un entorno local con Python.
 
-## Reflexión DUA (máximo 7 renglones en entrega)
-Borrador pendiente de revisión grupal: La organización modular y los mensajes de
-estado legibles facilitan que diferentes integrantes y usuarios comprendan el
-funcionamiento. Los datos se mantienen en estructuras consultables y los módulos
-se pueden probar por separado. La documentación y las pruebas ofrecen varias vías
-para interpretar y verificar el comportamiento. Debe ajustarse a la arquitectura
-final y a los aportes del grupo.
+Resultados y discusión
+
+La integración se estructuró en los directorios modulos, tests y articulo, acompañados del archivo README y la configuración de Git. Se ejecutaron siete pruebas unitarias, con resultado satisfactorio (OK). También se ejecutó Pycodestyle sobre los módulos y las pruebas, sin reportes visibles de errores en la ejecución documentada.
+
+En la Tarea 4 se reportaron previamente tiempos de 1,29 ms para la búsqueda original y 241 ns para la búsqueda optimizada con set, correspondientes a una mejora estimada de 99,9813 %. Estos valores son resultados previos y requieren una nueva medición reproducible sobre la integración para confirmar el rendimiento.
+
+La estructura modular permite revisar cada escenario por separado, facilita las pruebas y mejora la mantenibilidad del proyecto.
+
+Conclusiones
+
+La integración permitió organizar tres soluciones en un proyecto Python común, con módulos separados y pruebas automatizadas. La ejecución de las siete pruebas y la revisión de estilo constituyen evidencias iniciales de verificación. La modularidad facilita el mantenimiento y futuras ampliaciones. Es necesario completar las mediciones de rendimiento en condiciones reproducibles y documentar la revisión cruzada del repositorio para finalizar la sustentación.
+
+Reflexión DUA
+
+La estructura modular, los nombres descriptivos y los mensajes legibles facilitan la comprensión del proyecto. La documentación y las pruebas ofrecen distintas formas de revisar y verificar el funcionamiento. La separación de módulos permite estudiar cada solución de forma independiente y favorece la participación y colaboración del equipo.
