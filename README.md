@@ -1,6 +1,6 @@
 # Proyecto integrado - Lenguajes Interpretados (Tarea 5)
 
-Grupo base: `202037696_44` (confirmar nombre definitivo del grupo colaborativo).
+Grupo colaborativo: Grupo 44.
 
 Integración de los módulos de las tareas individuales:
 - **Tarea 4:** optimización de búsqueda y detección de sobrecorriente.
